@@ -13,3 +13,6 @@ def greet(name):
 
 # This script accepts user input and performs string operations
 # Author: KWNS-q
+
+# Added a simple testing line for rebase branch
+print("Testing rebase branch update")
